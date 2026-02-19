@@ -1,0 +1,22 @@
+{
+  "name": "bybit-lib-analyser",
+  "version": "1.0.0",
+  "description": "Комплексный анализ и тестирование библиотеки bybit-api",
+  "main": "analysis.js",
+  "scripts": {
+    "analyze": "node analysis.js",
+    "test": "echo \"Запустите npm run analyze для анализа библиотеки\" && exit 1"
+  },
+  "dependencies": {
+    "bybit-api": "^4.5.3"
+  },
+  "keywords": [
+    "bybit",
+    "api",
+    "analysis",
+    "crypto",
+    "exchange"
+  ],
+  "author": "Oleg Prudkov",
+  "license": "MIT"
+}
